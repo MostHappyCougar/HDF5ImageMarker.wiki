@@ -27,6 +27,9 @@ Once the `torch_importer.py` starts mentioned parameters of `config.xml` will be
 * source_folder doesn't exist: `conf_err05`
 * output_folder begins with space: `conf_err06`
 * output_folder doesn't exist: `conf_err07`
+* marks_counts is lower or equals to zero: `conf_err08`
+* marks_counts is not filled: `conf_err09`
+* marks_counts is not integer: `conf_err10`
 * file_name is empty or starts with space: `conf_err11`
 * dataset_name is empty or starts with space: `conf_err12`
 * write_mode is empty or equals no 'a' or 'w': `conf_err13`
