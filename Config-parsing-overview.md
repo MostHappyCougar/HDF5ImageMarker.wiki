@@ -8,12 +8,13 @@ At this moment following parameters are have impact to utility work:
 * `source_folder` - The folder that images for marking is store in
 * `output_folder` - the folder where the HDF5 file will be save
 * `marks_counts` - count of poits that will be marked up
-* `file_name` - name of HDF5 file. Should be specitied without file extention
+* `file_name` - name of HDF5 file. Should be specitied without file extention (should be specified **only filename**)
 * `dataset_name` - name of dataset inside the HDF5 file
 ### Parameters restrictions:
 * `img_w`, `img_h`, `window_size_w`, `window_size_h`, `marks_counts`: Above than zero. Only integer value.
 * `source_folder`, `output_folder`: Should not begins with space. The folder mentioned in this tag must be exist. Any string
 * `file_name`, `dataset_name`: Any string. Should not begins with space.
+* Source folder that stamped in `source_folder` tag should have at least one subdirectory inside with images for marking stored there
 
 Each parameter should not be empty
 # Parsing overview
@@ -37,3 +38,5 @@ Once the `torch_importer.py` starts mentioned parameters of `config.xml` will be
 * file_name is empty or starts with space: `conf_err11`
 * dataset_name is empty or starts with space: `conf_err12`
 * write_mode is empty or equals no 'a' or 'w': `conf_err13`
+### source_folder structure
+* no subdirectory upon source_folder or no content stored in subdirectory: `imp_err01`
