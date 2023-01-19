@@ -4,7 +4,6 @@ Main purpose of using xml config for utility configuration is *uniformity* of da
 ## Working parameters
 At this moment following parameters are have impact to utility work:
 * `img_w` and `img_h` - the sizes that an each image will be resized to. img_w is image width, img_h is image height
-* `window_size_w` and `window_size_h` - It's aboout size of window an each image will be show upon
 * `source_folder` - The folder that images for marking is store in
 * `output_folder` - the folder where the HDF5 file will be save
 * `marks_counts` - count of poits that will be marked up
