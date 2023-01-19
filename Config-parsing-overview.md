@@ -6,7 +6,7 @@ At this moment following parameters are have impact to utility work:
 * `img_w` and `img_h` - the sizes that an each image will be resized to. img_w is image width, img_h is image height
 * `source_folder` - The folder that images for marking is store in
 * `output_folder` - the folder where the HDF5 file will be save
-* `marks_counts` - count of poits that will be marked up
+* `marks_count` - count of poits that will be marked up
 * `file_name` - name of HDF5 file. Should be specitied without file extention (should be specified **only filename**)
 * `dataset_name` - name of dataset inside the HDF5 file
 ### Parameters restrictions:
@@ -17,4 +17,4 @@ At this moment following parameters are have impact to utility work:
 
 Each parameter should not be empty
 # Parsing overview
-Once the `img_marker.py` starts mentioned parameters of `config.xml` will be parsed and write down into the memory as regular python variables and the will be used in different segments of this utility. No parameters change during `img_marker.py` still running will have impact to utility work and will be considered only once the `img_markerr.py` restarted.
+Once the `img_marker.py` starts mentioned parameters of `config.xml` will be parsed and write down into the memory as regular python variables and the will be used in different segments of this utility. No parameters change during `img_marker.py` still running will have impact to utility work and will be considered only once the `img_marker.py` restarted.
