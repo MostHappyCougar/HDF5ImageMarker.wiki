@@ -8,7 +8,7 @@ For image has been wrote down in `'Images'` dataset by number `n` a list of mark
 
 The one file may have any number of data groups (dataset is everywhere in this Wiki)
 ## Images structure
-The image is being saved as array with shape (img_w, img_h, 3) where:
+The image is being saved as array with shape (3, img_h, img_w) where:
 > img_w is image width specified in `img_w` tag in config
 
 > img_h is image hight specified in `img_h` tag in config
