@@ -1,5 +1,5 @@
 # Config parameters applying 
-Once the `config.xml` has been configured successfully and `torch_importer.py` ran parameters `img_h`, `img_w`, `window_size_h`, `window_size_w`, `marks_counts` will be used for current marking stage.
+Once the `config.xml` has been configured successfully and `img_marker.py` ran parameters `img_h`, `img_w`, `marks_counts` will be used for current marking stage.
 ## Image marking
 Once you see an imported image you may mark up any points the number of which is equals to `marks_counts` specified in config. When all possible marks have been marked the atemption of marking up new point will have o impact.
 ### Marks amendment
