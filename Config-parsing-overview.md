@@ -10,7 +10,7 @@ At this moment following parameters are have impact to utility work:
 * `file_name` - name of HDF5 file. Should be specitied without file extention (should be specified **only filename**)
 * `dataset_name` - name of dataset inside the HDF5 file
 ### Parameters restrictions:
-* `img_w`, `img_h`, `marks_counts`: Above than zero. Only integer value.
+* `img_w`, `img_h`, `marks_count`: Above than zero. Only integer value.
 * `source_folder`, `output_folder`: Should not begins with space. The folder mentioned in this tag must be exist. Any string
 * `file_name`, `dataset_name`: Any string. Should not begins with space.
 * Source folder that stamped in `source_folder` tag should have at least one subdirectory inside with images for marking stored there
