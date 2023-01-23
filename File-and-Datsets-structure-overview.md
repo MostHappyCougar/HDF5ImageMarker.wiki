@@ -18,7 +18,7 @@ The image is being saved as array with shape (3, img_h, img_w) where:
 This array contains color intensity of each channel in each pixel as float value. The intensity values interpolates between 0 and 1 values. 
 ## Marks list structure
 Coordinates of marks will be write down as array with shape (marks_counts, 2) where:
-> marks_counts the count of marks specified in `marks_counts` tag of config
+> marks_count the count of marks specified in `marks_counts` tag of config
 
 > 2 is coordinates list. First value is x coordinate, second value is y coordinate
 
